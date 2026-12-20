@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/medusa-banner.webp" alt="Medusa — Plan, Execute Safely, Recover" width="100%">
+  <img src="assets/project-house-ai-cover.webp" alt="Medusa — Plan, Execute Safely, Recover" width="100%">
 </p>
 
 # Medusa
