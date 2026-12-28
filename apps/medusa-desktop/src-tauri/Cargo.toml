@@ -18,7 +18,7 @@ tauri-build = { version = "2", features = [] }
 [dependencies]
 base64 = "0.22"
 image = { version = "0.25", default-features = false, features = ["gif", "jpeg", "png", "webp"] }
-keyring = "=4.1.5"
+keyring = "=4.2.0"
 medusa-config = { path = "../../../crates/medusa-config" }
 medusa-core = { path = "../../../crates/medusa-core" }
 medusa-daemon = { path = "../../../crates/medusa-daemon" }
